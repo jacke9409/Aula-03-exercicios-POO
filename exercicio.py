@@ -4,25 +4,25 @@
 #  transforme  cadastra() e listar() em métodos.
 # o programa principal deve apenas criar o objeto e chamar os métodos.
 # codigos sem POO:
-# alunos = []
-# def cadastrar():
-#     nome = input("Nome: " )
-#     idade = int(input("idade: "))
-#     alunos.append({"Nome": nome, "idade": idade})
-#     print(f"aluno cadastrado: {nome}")
+alunos = []
+def cadastrar():
+        nome = input("Nome: " )
+        idade = int(input("idade: "))
+        alunos.append({"Nome": nome, "idade": idade})
+        print(f"aluno cadastrado: {nome}")
 
-# def listar():
-#     for a in alunos:
-#         print(f"{a['nome']} - {a['idade']} anos")
+def listar():
+    for a in alunos:
+        print(f"{a['nome']} - {a['idade']} anos")
 
-# while True:
-#     op = input("1-Cadastrar 2-Listar 3-Sair: ")
-#     if op == "1":
-#         cadastrar()
-#     elif op == "2":
-#         listar()
-#     elif op == "3":
-#         break
+while True:
+    op = input("1-Cadastrar 2-Listar 3-Sair: ")
+    if op == "1":
+        cadastrar()
+    elif op == "2":
+        listar()
+    elif op == "3":
+        break
 
 #   classe aluno
 class Aluno:
